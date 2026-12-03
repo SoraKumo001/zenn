@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare Pages はもういらない、HTMLをWorkersで最短デプロイ"
+title: "Cloudflare Pages はもういらない、HTML を Workers で最短デプロイ"
 emoji: "📘"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["cloudflare", "cloudflareworkers", "cloudflarepages"]
